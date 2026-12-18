@@ -54,9 +54,8 @@ Sav kod koji kucate, kucate na **ENGLESKOM**!!! (uključujući i naziv sekcija, 
 * Komponente kreću velikim slovom ***ComponentExample***
 Konstante se pišu u ***snake_case***-u velikim slovima ***CONST_EXAMPLE***.
 * CSS klase se pišu u ***kebab-case***-u malim slovima.
-* SCSS fajlovi imaju isti naziv kao i komponente
 
-Sekcije sajta pravite u folderu `./src/components/`. Potrebno je da napravite folder sa fajlom koji ima naziv vaše sekcije na *engleskom jeziku* i u sebi sadrži komponentu. Nakon toga import-ujete i export-ujete vašu komponentu u okviru [`./src/components/index.tsx`](./src/components/index.tsx).
+Sekcije sajta pravite u folderu `./src/components/`. Potrebno je da napravite folder sa fajlom koji ima naziv vaše sekcije na *engleskom jeziku* i u sebi sadrži komponentu. Nakon toga import-ujete i export-ujete vašu komponentu u okviru `./app/page.tsx`.
 Sve ostale komoponente koje pravite i jedino će se koristiti u vašoj sekciji, ostavite ih u istom folderu ili kreirajte isto folder u vašoj sekciji sa komponentom itd.
 
 Ukoliko pravite neku deljenu komponentu, poput text-box-a, na isti način kao i sekciju samo na putanji `./src/components/-shared/` i export-ujete na isti fazon kao i sekciju.
@@ -76,7 +75,6 @@ const YourSection = () => {
     )
 }
 ```
-Imate primer na putanji `./src/components/Example` 
 
 ## SLIKE
 Kada ne znate šta da stavite za alt tag, stavite prazan string.
